@@ -11,6 +11,6 @@ carbon balance issues.
 
 Through its underlying detailed forest inventory database, the projections provide these insights at varying scales, thus serving forest managers and policy makers at the national and international levels.
 
-Since 1996, EFISCEN has been jointly developed and applied at Alterra and EFI. EFISCEN is planned to be released under GPL v3 during 2015/2016.
+Since 1996, EFISCEN has been jointly developed and applied at Alterra and EFI. EFISCEN has been released under GPL v3 in 2016.
 
 [EFISCEN at EFI](http://www.efi.int/portal/virtual_library/databases/efiscen/)
